@@ -1,0 +1,1 @@
+&copy; TrueSight Pulse by BMC Software, Inc.
