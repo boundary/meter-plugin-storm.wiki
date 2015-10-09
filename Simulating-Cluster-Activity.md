@@ -1,6 +1,6 @@
 ## Install the truesightpulse-vagrant-storm environment:
 
-First setup an environment a testing Storm cluster with:
+First setup a testing Storm cluster with:
 
 ```sh
 $ git clone http://github.com/boundary/truesightpulse-vagrant-storm
