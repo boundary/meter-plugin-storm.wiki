@@ -15,8 +15,11 @@ $ API_TOKEN=<your_api_token> vagrant up ubuntu-14.04
 ```
 tar -zxf apache-storm-0.9.3.tar.gz
 cd apache-storm-0.9.3/
+```
 
 3. Upload a some topology to Storm
+
+```
 bin/storm jar \
   examples/storm-starter/storm-starter-topologies-0.9.3.jar \
   storm.starter.WordCountTopology \
