@@ -19,7 +19,7 @@ $ wget http://mirrors.nxnethosting.com/apache/storm/apache-storm-0.9.3/apache-st
 $ tar -zxf apache-storm-0.9.3.tar.gz
 $ cd apache-storm-0.9.3/
 ```
-#### Upload a some topology to Storm
+#### Upload some example topology to Storm
 
 ```
 $ bin/storm jar \
