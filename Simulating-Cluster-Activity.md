@@ -32,11 +32,11 @@ $ bin/storm jar \
   examples/storm-starter/storm-starter-topologies-0.9.3.jar \
   storm.starter.ExclamationTopology \
   exclamation-topology \
-  -c nimbus.host=localhost \
+  -c nimbus.host=localhost
 
 $ bin/storm jar \
   examples/storm-starter/storm-starter-topologies-0.9.3.jar \
   storm.starter.ReachTopology \
   reach-topology \
-  -c nimbus.host=localhost \
+  -c nimbus.host=localhost
 ```
